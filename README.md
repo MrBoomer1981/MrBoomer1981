@@ -46,7 +46,9 @@ Epoch 4/inf  ░░░░░░░░░░░░  Agent training & reliability 
 
 ## 🧾 Checkpoints
 
-- **[My_LIfe](https://github.com/MrBoomer1981/MY_LIFE)** — my personal learning space for course notes, proofs, and worked examples.
+<p align="center">
+  <a href="https://github.com/MrBoomer1981/MY_LIFE"><img src="assets/projects/my-life.png" alt="My_LIfe — my personal learning space for course notes, proofs, and worked examples" width="420" /></a>
+</p>
 
 ## 📡 Inference
 *How to reach me.*
