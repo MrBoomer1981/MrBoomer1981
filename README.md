@@ -9,19 +9,16 @@
 ## Goals
 
 ```text
-$ cat goals.txt
+$ python train.py --model me --epochs inf
 
-NOW    Math for ML
-       Linear algebra, calculus, probability, and statistics
-
-NOW    Deep learning
-       Train a CNN in PyTorch, then work toward Transformers
-
-NEXT   AI agents
-       Build an agent from scratch that uses tools and tracks state
-
-FOCUS  Agent training and reliability
-       Train with RL and evaluate on tasks held out from training
+Epoch 1/inf  ━━━━━━░░░░░░  Math for ML                    [in progress]
+                           Linear algebra, calculus, probability, and statistics
+Epoch 2/inf  ━━━━━━░░░░░░  Deep learning                  [in progress]
+                           Train a CNN in PyTorch, then work toward Transformers
+Epoch 3/inf  ░░░░░░░░░░░░  AI agents from scratch         [up next]
+                           Build an agent that uses tools and tracks state
+Epoch 4/inf  ░░░░░░░░░░░░  Agent training & reliability   [queued]
+                           Train with RL and evaluate on held-out tasks
 ```
 
 ---
