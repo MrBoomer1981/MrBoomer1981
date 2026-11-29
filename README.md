@@ -87,5 +87,5 @@ dropout: 0.0           # never skip a study session
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=MrBoomer1981&show_icons=true&hide_border=true" height="150" />
-  <img src="https://streak-stats.demolab.com/?user=MrBoomer1981&hide_border=true" height="150" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=MrBoomer1981&hide_border=true" alt="GitHub contribution streak" height="150" />
 </p>
