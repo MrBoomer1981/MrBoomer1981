@@ -3,17 +3,25 @@
 </p>
 
 <p align="center">
-  <i>AI researcher · currently: math → next: agentic systems · building weird and creative things along the way</i>
+  <i>Studying machine learning and building AI agents for multi-step tasks.</i>
 </p>
 
-```text
-$ python train.py --model me --epochs inf
+## Goals
 
-Epoch 1/inf  ━━━━━━━━━━━━━━━━━━━━  Python & ML fundamentals            loss: 1.90  ✓
-Epoch 2/inf  ━━━━━━━━━━░░░░░░░░░░  Math for ML (linear algebra,       loss: 1.21  ← you are here
-                                    calculus, probability)
-Epoch 3/inf  ░░░░░░░░░░░░░░░░░░░░  Agentic systems: from "built with  loss: ----  [queued]
-                                    LLM help" to "built from scratch"
+```text
+$ cat goals.txt
+
+NOW    Math for ML
+       Linear algebra, calculus, probability, and statistics
+
+NOW    Deep learning
+       Train a CNN in PyTorch, then work toward Transformers
+
+NEXT   AI agents
+       Build an agent from scratch that uses tools and tracks state
+
+FOCUS  Agent training and reliability
+       Train with RL and evaluate on tasks held out from training
 ```
 
 ---
@@ -47,35 +55,10 @@ Epoch 3/inf  ░░░░░░░░░░░░░░░░░░░░  Agent
   <a href="https://github.com/MrBoomer1981/DEEper"><img src="assets/projects/deeper.png" alt="DEEper — deep research engine" width="49%" /></a>
   <a href="https://github.com/MrBoomer1981/Bot_for_Roglike"><img src="assets/projects/balatro-bot.png" alt="Bot_for_Roglike — Balatro autopilot" width="49%" /></a>
   <a href="https://github.com/MrBoomer1981/RaYa-Assist"><img src="assets/projects/raya-assist.png" alt="RaYa-Assist — multi-agent assistant" width="49%" /></a>
-  <a href="#-next-experiments"><img src="assets/projects/next-agent.png" alt="minimal-agent — next experiment" width="49%" /></a>
+  <a href="#goals"><img src="assets/projects/next-agent.png" alt="minimal-agent — next experiment" width="49%" /></a>
 </p>
 
 > **LLM-assisted** = written with LLM help. I go through each one until I can explain every line.
-
-## 📊 Eval metrics
-*Honest numbers.*
-
-```text
-projects_shipped         : 3
-agent_systems_built      : 2    # with LLM help; rebuilding from scratch is the plan
-balatro_bot_win_rate     : 1/16 (mean ante 4.2)   # first measurement, improving
-tests_in_largest_project : ~1,100
-bugs_fixed_at_3am        : too many
-```
-
-## ⚙️ Hyperparameters
-```yaml
-learning_rate: high
-batch_size: 1          # one thing at a time
-curiosity: 1.0
-dropout: 0.0           # never skip a study session
-```
-
-## 🔬 Next experiments
-- [ ] Implement gradient descent and backprop from scratch in NumPy (to connect the math to the models)
-- [ ] Write short notes on each math topic I finish, in my own words
-- [ ] Rebuild a minimal agent from scratch: loop, tools, memory, no frameworks
-- [ ] Compare it with RaYa's orchestrator and write up the differences
 
 ## 📡 Inference
 *How to reach me.*
