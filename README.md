@@ -27,7 +27,6 @@ Epoch 4/inf  ░░░░░░░░░░░░  Agent training & reliability 
 *What I'm feeding myself right now.*
 
 - **Studying now:** math for ML — linear algebra, calculus, probability
-- **Building now:** [DEEper](https://github.com/MrBoomer1981/DEEper) — a deep research engine that writes long cited reports
 - **Up next:** agentic systems — tool use, planning, memory, evaluation
 - **Always running:** creative side projects, because that's where I learn the most
 
@@ -46,16 +45,8 @@ Epoch 4/inf  ░░░░░░░░░░░░  Agent training & reliability 
 <!-- Add only what you actually use: NumPy, PyTorch, pandas, scikit-learn, Jupyter, ... -->
 
 ## 🧾 Checkpoints
-*Saved models, a.k.a. my projects.*
 
-<p align="center">
-  <a href="https://github.com/MrBoomer1981/DEEper"><img src="assets/projects/deeper.png" alt="DEEper — deep research engine" width="49%" /></a>
-  <a href="https://github.com/MrBoomer1981/Bot_for_Roglike"><img src="assets/projects/balatro-bot.png" alt="Bot_for_Roglike — Balatro autopilot" width="49%" /></a>
-  <a href="https://github.com/MrBoomer1981/RaYa-Assist"><img src="assets/projects/raya-assist.png" alt="RaYa-Assist — multi-agent assistant" width="49%" /></a>
-  <a href="#goals"><img src="assets/projects/next-agent.png" alt="minimal-agent — next experiment" width="49%" /></a>
-</p>
-
-> **LLM-assisted** = written with LLM help. I go through each one until I can explain every line.
+- **[My_LIfe](https://github.com/MrBoomer1981/MY_LIFE)** — my personal learning space for course notes, proofs, and worked examples.
 
 ## 📡 Inference
 *How to reach me.*
