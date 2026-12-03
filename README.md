@@ -34,6 +34,7 @@ Epoch 4/inf  ░░░░░░░░░░░░  Agent training & reliability 
 *My stack.*
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?logo=telegram&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
@@ -45,6 +46,8 @@ Epoch 4/inf  ░░░░░░░░░░░░  Agent training & reliability 
 <!-- Add only what you actually use: NumPy, PyTorch, pandas, scikit-learn, Jupyter, ... -->
 
 ## 🧾 Checkpoints
+
+**[KNN in C](https://github.com/MrBoomer1981/KNN)** implements k-nearest neighbors from scratch in C11, with callbacks for distance and class labels. I benchmarked it on three binary classification datasets (Pokémon, Speed Dating, and Student Performance) over 10 stratified train/test splits. [Benchmark results](https://github.com/MrBoomer1981/KNN/blob/main/BENCHMARK.md)
 
 <p align="center">
   <a href="https://github.com/MrBoomer1981/MY_LIFE"><img src="assets/projects/my-life.png" alt="My_LIfe — my personal learning space for course notes, proofs, and worked examples" width="420" /></a>
