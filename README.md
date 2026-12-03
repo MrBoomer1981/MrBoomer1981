@@ -47,9 +47,8 @@ Epoch 4/inf  ░░░░░░░░░░░░  Agent training & reliability 
 
 ## 🧾 Checkpoints
 
-**[KNN in C](https://github.com/MrBoomer1981/KNN)** implements k-nearest neighbors from scratch in C11, with callbacks for distance and class labels. I benchmarked it on three binary classification datasets (Pokémon, Speed Dating, and Student Performance) over 10 stratified train/test splits. [Benchmark results](https://github.com/MrBoomer1981/KNN/blob/main/BENCHMARK.md)
-
 <p align="center">
+  <a href="https://github.com/MrBoomer1981/KNN"><img src="assets/projects/knn.png" alt="KNN — k-nearest neighbors in C11, benchmarked on Pokémon, Speed Dating, and Student Performance" width="420" /></a>
   <a href="https://github.com/MrBoomer1981/MY_LIFE"><img src="assets/projects/my-life.png" alt="My_LIfe — my personal learning space for course notes, proofs, and worked examples" width="420" /></a>
 </p>
 
