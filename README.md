@@ -61,6 +61,6 @@ Epoch 4/inf  ░░░░░░░░░░░░  Agent training & reliability 
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MrBoomer1981&show_icons=true&hide_border=true" height="150" />
+  <img src="https://github-stats-extended.vercel.app/api?username=MrBoomer1981&amp;show_icons=true&amp;hide_border=true" alt="GitHub profile statistics" height="150" />
   <img src="https://github-readme-streak-stats-eight.vercel.app/?user=MrBoomer1981&hide_border=true" alt="GitHub contribution streak" height="150" />
 </p>
